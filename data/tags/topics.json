@@ -40,11 +40,12 @@
       "name": "3D data curation",
       "description": "Curation, processing, annotation, and synthesis of large-scale 3D asset datasets for training and evaluating 3D generative and perception models.",
       "created_at": "2026-05-28T16:53:37Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2602.03907",
         "2602.16317",
-        "2603.07660"
+        "2603.07660",
+        "2611.37118"
       ]
     },
     {
@@ -77,6 +78,15 @@
       ]
     },
     {
+      "name": "3D geometric foundation models",
+      "description": "End-to-end feedforward foundation models that jointly predict 3D/4D scene geometry and entity-level understanding (e.g., instance/entity masks) directly from multi-view images or videos, using learned object queries instead of post-hoc clustering.",
+      "created_at": "2026-12-01T17:10:20Z",
+      "usage_count": 1,
+      "examples": [
+        "2611.35909"
+      ]
+    },
+    {
       "name": "3D human mesh recovery",
       "description": "Methods for reconstructing full-body 3D human pose, shape, and mesh representations from images or videos, often using parametric body models, keypoints, masks, and geometry-aware supervision.",
       "created_at": "2026-05-28T17:38:30Z",
@@ -93,7 +103,7 @@
       "name": "3D mesh generation",
       "description": "Methods for generating 3D mesh geometry and topology, including autoregressive or neural representations that improve mesh structure, edge flow, UV layout, and artist-quality surface regularity.",
       "created_at": "2026-05-28T06:58:52Z",
-      "usage_count": 10,
+      "usage_count": 11,
       "examples": [
         "2604.09132",
         "2604.17472",
@@ -104,7 +114,8 @@
         "2606.30673",
         "2607.10623",
         "2607.13365",
-        "2607.28675"
+        "2607.28675",
+        "2611.37349"
       ]
     },
     {
@@ -157,7 +168,7 @@
       "name": "3D scene generation",
       "description": "Methods for generating complete 3D scenes from visual or other conditioning signals, including large-scale scene synthesis, latent-space extension, patch-wise generation, and geometry-aware refinement.",
       "created_at": "2026-05-28T06:28:32Z",
-      "usage_count": 41,
+      "usage_count": 42,
       "examples": [
         "2603.29387",
         "2603.29089",
@@ -199,7 +210,8 @@
         "2610.23121",
         "2610.32250",
         "2611.30219",
-        "2611.34079"
+        "2611.34079",
+        "2611.40922"
       ]
     },
     {
@@ -549,7 +561,7 @@
       "name": "agent environment synthesis",
       "description": "Methods for generating synthetic interactive environments and tasks for training AI agents, including quality control of synthesized tasks and support for multiple interaction interfaces.",
       "created_at": "2026-10-23T05:44:48Z",
-      "usage_count": 8,
+      "usage_count": 9,
       "examples": [
         "2610.26828",
         "2610.33966",
@@ -558,7 +570,8 @@
         "2611.03634",
         "2611.21152",
         "2611.24154",
-        "2611.18639"
+        "2611.18639",
+        "2611.36327"
       ]
     },
     {
@@ -695,7 +708,7 @@
       "name": "agentic reinforcement learning",
       "description": "Reinforcement learning methods for LLM-based agents that operate across multiple sessions, including techniques for advantage estimation, trajectory-level optimization, and hierarchical credit assignment in agentic trajectories.",
       "created_at": "2026-10-17T05:21:26Z",
-      "usage_count": 13,
+      "usage_count": 14,
       "examples": [
         "2610.22174",
         "2610.22448",
@@ -709,27 +722,30 @@
         "2611.17167",
         "2611.16409",
         "2611.32884",
-        "2611.34777"
+        "2611.34777",
+        "2611.32016"
       ]
     },
     {
       "name": "agentic search",
       "description": "Development and evaluation of LLM agents that perform iterative prior-art search, document inspection, and reasoning for patent novelty assessment; includes benchmark construction and supervised fine-tuning of a compact agent.",
       "created_at": "2026-10-28T06:44:06Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2610.33503",
-        "2610.34714"
+        "2610.34714",
+        "2611.32660"
       ]
     },
     {
       "name": "agentic video understanding",
       "description": "Research direction in which models interactively decide when and where to explore, inspect, and re-examine video content to answer fine-grained questions about long videos, covering verifiable benchmark/task construction and post-training from exploration trajectories.",
       "created_at": "2026-11-20T08:18:55Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2611.22790",
-        "2611.28167"
+        "2611.28167",
+        "2611.35465"
       ]
     },
     {
@@ -1196,9 +1212,10 @@
       "name": "autonomous driving benchmark evaluation",
       "description": "Datasets and evaluation protocols for autonomous-driving and naturalistic-driving perception, behavior modeling, prediction, and robustness under real-world confounds.",
       "created_at": "2026-07-29T01:03:58Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2607.23822"
+        "2607.23822",
+        "2611.40972"
       ]
     },
     {
@@ -1345,7 +1362,7 @@
       "name": "autoregressive video generation",
       "description": "Methods for generating videos sequentially with causal/autoregressive models, often emphasizing streaming synthesis, long-horizon coherence, memory management, and real-time interactive generation.",
       "created_at": "2026-05-28T08:21:59Z",
-      "usage_count": 28,
+      "usage_count": 29,
       "examples": [
         "2605.12496",
         "2605.15190",
@@ -1374,7 +1391,8 @@
         "2610.22347",
         "2610.29989",
         "2611.02822",
-        "2611.23417"
+        "2611.23417",
+        "2611.41909"
       ]
     },
     {
@@ -1484,7 +1502,7 @@
       "name": "CAD generation",
       "description": "Methods for generating structured, editable computer-aided design representations such as BReps or parametric surfaces from text, images, point clouds, meshes, or other inputs.",
       "created_at": "2026-05-28T18:15:08Z",
-      "usage_count": 7,
+      "usage_count": 8,
       "examples": [
         "2603.05607",
         "2606.26299",
@@ -1492,17 +1510,19 @@
         "2608.16485",
         "2608.26238",
         "2611.22563",
-        "2611.24681"
+        "2611.24681",
+        "2611.38444"
       ]
     },
     {
       "name": "camera trajectory generation",
       "description": "Autoregressive or sequence-based models that generate camera pose trajectories conditioned on scene geometry and language, including pose tokenization, 3D anchoring, and applications to video generation and active perception.",
       "created_at": "2026-10-22T05:52:12Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2610.09513",
-        "2610.30753"
+        "2610.30753",
+        "2611.40544"
       ]
     },
     {
@@ -1595,7 +1615,7 @@
       "name": "code-as-policy",
       "description": "机器人学习中的代码即策略方法，涵盖零样本程序合成、闭环自修复、持久技能记忆、进化搜索等自我改进机制，以及跨实体可移植性和技能经济等议题。",
       "created_at": "2026-08-18T01:41:15Z",
-      "usage_count": 9,
+      "usage_count": 10,
       "examples": [
         "2608.01851",
         "2608.21031",
@@ -1605,7 +1625,8 @@
         "2610.23479",
         "2610.40799",
         "2611.31205",
-        "2611.33144"
+        "2611.33144",
+        "2611.36564"
       ]
     },
     {
@@ -2026,7 +2047,7 @@
       "name": "dexterous robot manipulation",
       "description": "Research on learning and control methods for multi-finger robotic hands to perform physically grounded object manipulation through sustained contact, including contact-aware policy learning and articulated object interaction.",
       "created_at": "2026-06-23T01:38:15Z",
-      "usage_count": 8,
+      "usage_count": 9,
       "examples": [
         "2606.15133",
         "2607.09701",
@@ -2035,7 +2056,8 @@
         "2610.26765",
         "2610.29997",
         "2611.11166",
-        "2611.30495"
+        "2611.30495",
+        "2611.41846"
       ]
     },
     {
@@ -2166,7 +2188,7 @@
       "name": "diffusion model acceleration",
       "description": "Methods for reducing inference cost and improving runtime efficiency of diffusion models, including sparsity, quantization, distillation, kernel optimization, and other deployment-oriented acceleration techniques.",
       "created_at": "2026-05-28T05:57:15Z",
-      "usage_count": 63,
+      "usage_count": 64,
       "examples": [
         "2605.26632",
         "2603.26357",
@@ -2230,7 +2252,8 @@
         "2611.06796",
         "2611.23226",
         "2611.31184",
-        "2611.29547"
+        "2611.29547",
+        "2611.30728"
       ]
     },
     {
@@ -2476,7 +2499,7 @@
       "name": "document parsing",
       "description": "Methods for extracting structured content, layout elements, and semantic information from documents, often using data curation, multimodal modeling, OCR, and training strategy optimization.",
       "created_at": "2026-05-28T06:40:51Z",
-      "usage_count": 27,
+      "usage_count": 28,
       "examples": [
         "2604.04771",
         "2604.22880",
@@ -2504,7 +2527,8 @@
         "2609.20423",
         "2610.33066",
         "2610.39301",
-        "2611.32617"
+        "2611.32617",
+        "2611.37727"
       ]
     },
     {
@@ -2643,7 +2667,7 @@
       "name": "embodied agent architecture",
       "description": "Modular cognitive architectures for embodied virtual agents, integrating perception, reasoning, and action in interactive 3D environments.",
       "created_at": "2026-08-18T01:47:37Z",
-      "usage_count": 26,
+      "usage_count": 29,
       "examples": [
         "2608.09848",
         "2608.11350",
@@ -2670,14 +2694,17 @@
         "2611.31201",
         "2611.30254",
         "2611.27689",
-        "2611.32238"
+        "2611.32238",
+        "2611.36517",
+        "2611.39655",
+        "2611.39431"
       ]
     },
     {
       "name": "embodied agent benchmark evaluation",
       "description": "Benchmark evaluation for embodied agents that interact with simulated environments to gain knowledge, covering physical experimentation, manipulation skills, and perception-planning abilities.",
       "created_at": "2026-10-28T06:40:23Z",
-      "usage_count": 12,
+      "usage_count": 13,
       "examples": [
         "2610.35385",
         "2610.00854",
@@ -2690,7 +2717,8 @@
         "2611.31115",
         "2611.33010",
         "2611.34347",
-        "2611.33143"
+        "2611.33143",
+        "2611.36464"
       ]
     },
     {
@@ -3040,9 +3068,10 @@
       "name": "game generation benchmark evaluation",
       "description": "Benchmarks and protocols for evaluating generated games or film-to-game adaptation quality, combining content preservation checks with agent-based playtesting of playable outputs.",
       "created_at": "2026-11-20T08:22:35Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2611.24669"
+        "2611.24669",
+        "2611.38800"
       ]
     },
     {
@@ -3101,12 +3130,14 @@
       "name": "generative game rendering",
       "description": "Research on using generative models (e.g., video or image foundation models) to render interactive game worlds in real time, decoupling gameplay logic and world state from visual generation, in the spirit of neural and generative game engines.",
       "created_at": "2026-08-29T07:56:02Z",
-      "usage_count": 4,
+      "usage_count": 6,
       "examples": [
         "2608.27168",
         "2610.12374",
         "2610.27999",
-        "2610.31466"
+        "2610.31466",
+        "2611.37359",
+        "2611.35782"
       ]
     },
     {
@@ -3293,7 +3324,7 @@
       "name": "GUI automation",
       "description": "Methods for automating graphical user interface workflows, including demonstration-based process replay, visual localization, and robust execution for desktop or web tasks.",
       "created_at": "2026-05-28T06:35:56Z",
-      "usage_count": 46,
+      "usage_count": 47,
       "examples": [
         "2604.01676",
         "2604.08516",
@@ -3340,7 +3371,8 @@
         "2607.28227",
         "2609.00028",
         "2610.00948",
-        "2611.23257"
+        "2611.23257",
+        "2611.35786"
       ]
     },
     {
@@ -3720,6 +3752,15 @@
       ]
     },
     {
+      "name": "image outpainting",
+      "description": "Methods for deciding and generating outward canvas expansion of images, including VLM-based prediction of asymmetric expansion parameters and generation of the extended regions for photo composition repair.",
+      "created_at": "2026-12-01T17:24:45Z",
+      "usage_count": 1,
+      "examples": [
+        "2611.37640"
+      ]
+    },
+    {
       "name": "image processing pipeline optimization",
       "description": "Methods for optimizing modular image processing or ISP pipelines, including module ordering and parameter selection, for downstream vision tasks using learning-based search or reinforcement learning.",
       "created_at": "2026-05-28T06:54:20Z",
@@ -3835,10 +3876,11 @@
       "name": "image-to-3D generation",
       "description": "Generation of 3D assets with geometry, appearance, and physically based rendering materials from one or more input images, spanning latent diffusion or flow-based generative pipelines and Gaussian or mesh output representations.",
       "created_at": "2026-08-29T07:56:21Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2608.23943",
-        "2610.22352"
+        "2610.22352",
+        "2611.36484"
       ]
     },
     {
@@ -3941,6 +3983,15 @@
       ]
     },
     {
+      "name": "intrinsic decomposition",
+      "description": "Methods that decompose images into intrinsic components such as albedo, shading, and material layers, often combined with amodal completion and foreground-background layer separation, to enable object editing, relighting, and cross-scene reinsertion.",
+      "created_at": "2026-12-01T17:06:16Z",
+      "usage_count": 1,
+      "examples": [
+        "2611.37846"
+      ]
+    },
+    {
       "name": "knowledge graph QA",
       "description": "Question answering methods that ground language-model responses in structured knowledge graphs and symbolic representations to improve provenance, reasoning, and factual reliability.",
       "created_at": "2026-05-28T07:36:57Z",
@@ -3953,7 +4004,7 @@
       "name": "KV cache optimization",
       "description": "Methods for improving LLM inference efficiency by managing, compressing, pruning, or evicting key-value cache entries during long-context prefill and decoding.",
       "created_at": "2026-05-28T16:25:56Z",
-      "usage_count": 46,
+      "usage_count": 48,
       "examples": [
         "2601.17668",
         "2602.01801",
@@ -4000,7 +4051,9 @@
         "2611.07025",
         "2610.42148",
         "2611.09709",
-        "2611.09825"
+        "2611.09825",
+        "2611.41446",
+        "2611.39694"
       ]
     },
     {
@@ -4017,7 +4070,7 @@
       "name": "latent diffusion",
       "description": "Research on diffusion models operating in learned latent spaces, including latent diffusion transformers, prediction targets, training objectives, and representation-dependent generation quality.",
       "created_at": "2026-05-28T05:55:05Z",
-      "usage_count": 12,
+      "usage_count": 13,
       "examples": [
         "2605.27102",
         "2605.15193",
@@ -4030,7 +4083,8 @@
         "2607.02998",
         "2610.12843",
         "2611.22287",
-        "2611.29064"
+        "2611.29064",
+        "2611.41506"
       ]
     },
     {
@@ -4274,7 +4328,7 @@
       "name": "LLM agent benchmark evaluation",
       "description": "Benchmarks and evaluation protocols for assessing LLM-based agents on interactive capabilities such as personalization, proactivity, memory use, tool use, and long-horizon decision-making.",
       "created_at": "2026-05-28T05:56:31Z",
-      "usage_count": 250,
+      "usage_count": 255,
       "examples": [
         "2605.27141",
         "2605.24219",
@@ -4525,14 +4579,19 @@
         "2611.26248",
         "2611.25252",
         "2611.30017",
-        "2611.34852"
+        "2611.34852",
+        "2611.34646",
+        "2611.36888",
+        "2611.37957",
+        "2611.39988",
+        "2611.38972"
       ]
     },
     {
       "name": "LLM agent data curation",
       "description": "Methods for selecting, filtering, labeling, or prioritizing interaction trajectories from LLM-based agents to support evaluation, preference data construction, and post-deployment improvement.",
       "created_at": "2026-05-28T06:37:12Z",
-      "usage_count": 65,
+      "usage_count": 66,
       "examples": [
         "2604.00356",
         "2604.10480",
@@ -4597,14 +4656,15 @@
         "2611.02074",
         "2611.08219",
         "2611.06866",
-        "2611.30207"
+        "2611.30207",
+        "2611.26722"
       ]
     },
     {
       "name": "LLM agent exploration",
       "description": "Methods and evaluations for enabling LLM-based agents to actively gather environment-specific information, discover states or affordances, and improve downstream task execution through exploration-oriented policies or training objectives.",
       "created_at": "2026-05-28T08:54:07Z",
-      "usage_count": 15,
+      "usage_count": 16,
       "examples": [
         "2605.16143",
         "2601.09259",
@@ -4620,7 +4680,8 @@
         "2603.11327",
         "2606.01528",
         "2606.11119",
-        "2606.14066"
+        "2606.14066",
+        "2611.35765"
       ]
     },
     {
@@ -4884,7 +4945,7 @@
       "name": "LLM agent skill learning",
       "description": "Methods for enabling LLM agents to acquire, store, reuse, evaluate, and refine reusable skills or tool-like procedures over time to improve long-horizon task solving and transfer.",
       "created_at": "2026-05-28T05:55:37Z",
-      "usage_count": 91,
+      "usage_count": 92,
       "examples": [
         "2605.27366",
         "2605.27209",
@@ -4976,14 +5037,15 @@
         "2610.17860",
         "2610.27227",
         "2610.33024",
-        "2610.33861"
+        "2610.33861",
+        "2611.36935"
       ]
     },
     {
       "name": "LLM agent skill retrieval",
       "description": "Methods for retrieving, selecting, and organizing reusable skills or tools from large libraries to improve LLM-based agent execution under context and efficiency constraints.",
       "created_at": "2026-05-28T06:52:22Z",
-      "usage_count": 8,
+      "usage_count": 9,
       "examples": [
         "2604.05333",
         "2604.20987",
@@ -4992,7 +5054,8 @@
         "2606.04391",
         "2607.22639",
         "2608.25500",
-        "2609.05824"
+        "2609.05824",
+        "2611.38132"
       ]
     },
     {
@@ -5046,7 +5109,7 @@
       "name": "LLM agent training",
       "description": "Training methods for LLM-based agents, including fine-grained credit assignment, reward shaping, and step-level supervision to improve long-horizon task performance.",
       "created_at": "2026-08-18T01:36:14Z",
-      "usage_count": 32,
+      "usage_count": 33,
       "examples": [
         "2608.05102",
         "2608.06113",
@@ -5079,7 +5142,8 @@
         "2610.28589",
         "2610.30949",
         "2611.03233",
-        "2611.04277"
+        "2611.04277",
+        "2611.37943"
       ]
     },
     {
@@ -5120,7 +5184,7 @@
       "name": "LLM architecture optimization",
       "description": "Research on improving large language model architectures and training dynamics through lightweight structural or parameterization changes, such as normalization, scaling, residual pathways, and optimizer-aware design.",
       "created_at": "2026-05-28T05:55:26Z",
-      "usage_count": 57,
+      "usage_count": 58,
       "examples": [
         "2605.26895",
         "2605.27358",
@@ -5178,7 +5242,8 @@
         "2611.19800",
         "2611.23026",
         "2611.23386",
-        "2611.27193"
+        "2611.27193",
+        "2611.26835"
       ]
     },
     {
@@ -5262,6 +5327,15 @@
         "2610.05140",
         "2610.21359",
         "2611.01927"
+      ]
+    },
+    {
+      "name": "LLM bias analysis",
+      "description": "Empirical and mechanistic analysis of social bias in large language models, examining how biases emerge and evolve across training stages, how training configurations affect them, and how internal model mechanisms encode bias.",
+      "created_at": "2026-12-01T17:30:47Z",
+      "usage_count": 1,
+      "examples": [
+        "2611.41054"
       ]
     },
     {
@@ -6386,7 +6460,7 @@
       "name": "LLM pretraining",
       "description": "Research on large language model pretraining methodology, including data processing pipelines, curriculum design, scaling behavior, controlled ablations, and evaluation protocols for understanding how foundational capabilities emerge before post-training.",
       "created_at": "2026-05-28T06:28:25Z",
-      "usage_count": 24,
+      "usage_count": 25,
       "examples": [
         "2603.27164",
         "2604.11152",
@@ -6411,7 +6485,8 @@
         "2611.21003",
         "2611.20404",
         "2611.22115",
-        "2611.26809"
+        "2611.26809",
+        "2611.34529"
       ]
     },
     {
@@ -6857,7 +6932,7 @@
       "name": "LLM safety monitoring",
       "description": "Methods for detecting, moderating, or monitoring unsafe outputs or internal safety signals in large language models, including probe-based classifiers, runtime monitors, and adaptive safety mechanisms.",
       "created_at": "2026-05-28T05:54:39Z",
-      "usage_count": 32,
+      "usage_count": 34,
       "examples": [
         "2605.25893",
         "2603.28590",
@@ -6890,7 +6965,9 @@
         "2608.24777",
         "2608.25697",
         "2609.29429",
-        "2611.25509"
+        "2611.25509",
+        "2611.36611",
+        "2611.37857"
       ]
     },
     {
@@ -6997,7 +7074,7 @@
       "name": "LLM software engineering benchmark evaluation",
       "description": "Benchmarking and empirical evaluation of large language models on software engineering tasks such as code generation, summarization, review, repair, and patch assessment, often focusing on prompting, context design, or task-specific evaluation protocols.",
       "created_at": "2026-05-28T17:59:28Z",
-      "usage_count": 34,
+      "usage_count": 35,
       "examples": [
         "2602.23047",
         "2603.03194",
@@ -7031,7 +7108,8 @@
         "2611.10304",
         "2611.20218",
         "2611.20882",
-        "2611.32973"
+        "2611.32973",
+        "2611.38050"
       ]
     },
     {
@@ -7590,10 +7668,11 @@
       "name": "memory-augmented robot manipulation",
       "description": "Methods and benchmarks enabling robots to retain and reuse salient visual information from past observations, such as selected keyframes or moment memories, for long-horizon manipulation tasks that require recalling no-longer-visible spatial locations and appearances.",
       "created_at": "2026-11-25T09:46:10Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2611.26745",
-        "2611.33915"
+        "2611.33915",
+        "2611.35690"
       ]
     },
     {
@@ -7619,7 +7698,7 @@
       "name": "Mixture-of-Experts",
       "description": "Research on sparse neural architectures that route inputs to subsets of expert modules, focusing here on pretraining strategies that encourage semantic expert specialization and modular deployment of large language models.",
       "created_at": "2026-05-28T07:59:33Z",
-      "usage_count": 36,
+      "usage_count": 37,
       "examples": [
         "2605.06663",
         "2605.06665",
@@ -7656,7 +7735,8 @@
         "2610.27598",
         "2610.37914",
         "2611.08089",
-        "2611.26358"
+        "2611.26358",
+        "2611.34821"
       ]
     },
     {
@@ -7819,7 +7899,7 @@
       "name": "model quantization",
       "description": "Methods for reducing model precision and deployment cost through post-training or calibration-based quantization, including quantization strategies for specialized settings such as merged or multi-expert models.",
       "created_at": "2026-05-28T09:04:58Z",
-      "usage_count": 54,
+      "usage_count": 55,
       "examples": [
         "2605.16882",
         "2605.19660",
@@ -7874,7 +7954,8 @@
         "2611.14413",
         "2611.15671",
         "2611.23388",
-        "2611.17605"
+        "2611.17605",
+        "2611.36480"
       ]
     },
     {
@@ -8015,9 +8096,10 @@
       "name": "motion graphics generation benchmark evaluation",
       "description": "Benchmarks and evaluation methodologies for LLM-generated motion graphics, i.e., animating static vector graphics (SVG/Lottie) from natural-language motion edit requests, typically using deterministic programmatic verification programs instead of VLM judges.",
       "created_at": "2026-11-11T06:46:35Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2611.10592"
+        "2611.10592",
+        "2611.36565"
       ]
     },
     {
@@ -8129,9 +8211,10 @@
       "name": "multi-task reinforcement learning",
       "description": "Methods and benchmarks for training a single policy on multiple heterogeneous reinforcement learning tasks, including shared representation, task coordination, sparse reward handling, and GPU-parallel simulation for efficiency.",
       "created_at": "2026-10-10T06:46:13Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2606.03335"
+        "2606.03335",
+        "2611.34703"
       ]
     },
     {
@@ -8349,7 +8432,7 @@
       "name": "multimodal agent memory",
       "description": "Research on memory mechanisms in multimodal agents, including representation and management strategies for static, dynamic, and self-evolving memory.",
       "created_at": "2026-10-16T05:26:42Z",
-      "usage_count": 9,
+      "usage_count": 11,
       "examples": [
         "2610.19366",
         "2610.06830",
@@ -8359,14 +8442,16 @@
         "2611.12872",
         "2611.23808",
         "2611.30287",
-        "2611.34907"
+        "2611.34907",
+        "2611.29912",
+        "2611.37268"
       ]
     },
     {
       "name": "multimodal agents",
       "description": "Methods for vision-language or multimodal models that act as agents by interleaving reasoning with external tool use, environment interaction, or multi-step decision making.",
       "created_at": "2026-05-28T05:37:05Z",
-      "usage_count": 136,
+      "usage_count": 138,
       "examples": [
         "2605.28774",
         "2605.28548",
@@ -8499,7 +8584,9 @@
         "2611.28202",
         "2611.31466",
         "2611.31895",
-        "2611.34290"
+        "2611.34290",
+        "2611.37375",
+        "2611.41879"
       ]
     },
     {
@@ -8515,7 +8602,7 @@
       "name": "multimodal benchmark evaluation",
       "description": "Evaluation methods and benchmarks for assessing multimodal models, including vision-language model robustness, generalization, and reasoning under controlled dataset variations.",
       "created_at": "2026-05-28T05:38:43Z",
-      "usage_count": 195,
+      "usage_count": 197,
       "examples": [
         "2605.27311",
         "2605.26396",
@@ -8709,7 +8796,9 @@
         "2611.28123",
         "2611.22343",
         "2611.30157",
-        "2611.30564"
+        "2611.30564",
+        "2611.32172",
+        "2611.38006"
       ]
     },
     {
@@ -8818,7 +8907,7 @@
       "name": "multimodal embedding",
       "description": "Methods for learning unified vector representations across text, image, audio, video, and mixed multimodal inputs, typically optimized with contrastive or retrieval-oriented objectives for search, recommendation, RAG, and cross-modal retrieval.",
       "created_at": "2026-05-28T05:56:26Z",
-      "usage_count": 30,
+      "usage_count": 31,
       "examples": [
         "2605.27295",
         "2604.02327",
@@ -8849,7 +8938,8 @@
         "2610.37364",
         "2611.00172",
         "2611.24249",
-        "2611.25419"
+        "2611.25419",
+        "2611.40240"
       ]
     },
     {
@@ -9029,7 +9119,7 @@
       "name": "multimodal reinforcement learning",
       "description": "Methods that apply reinforcement learning objectives or reward-based optimization to multimodal models, especially for improving visual or cross-modal reasoning and modality integration.",
       "created_at": "2026-05-28T05:56:36Z",
-      "usage_count": 52,
+      "usage_count": 53,
       "examples": [
         "2605.25437",
         "2604.00479",
@@ -9082,7 +9172,8 @@
         "2610.10893",
         "2610.29552",
         "2611.06728",
-        "2605.09614"
+        "2605.09614",
+        "2611.36436"
       ]
     },
     {
@@ -9388,9 +9479,10 @@
       "name": "multimodal tokenization",
       "description": "面向多模态生成模型的tokenizer设计，涵盖音频、图像和视频的潜在压缩表示，为条件扩散模型提供基础。",
       "created_at": "2026-08-18T01:40:05Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2608.05798"
+        "2608.05798",
+        "2611.36545"
       ]
     },
     {
@@ -9476,7 +9568,7 @@
       "name": "native multimodal models",
       "description": "End-to-end multimodal foundation models that integrate visual and language processing within a unified architecture rather than relying on separate pretrained encoders, adapters, or late fusion pipelines.",
       "created_at": "2026-05-28T05:37:01Z",
-      "usage_count": 53,
+      "usage_count": 54,
       "examples": [
         "2605.28820",
         "2605.25979",
@@ -9529,7 +9621,8 @@
         "2609.01607",
         "2609.11929",
         "2609.38597",
-        "2611.16517"
+        "2611.16517",
+        "2611.40926"
       ]
     },
     {
@@ -9887,7 +9980,7 @@
       "name": "on-policy distillation",
       "description": "Methods for training student models using teacher feedback on the student's own generated trajectories, often improving imitation learning, alignment, or policy transfer compared with purely offline sequence-level distillation.",
       "created_at": "2026-05-28T05:38:18Z",
-      "usage_count": 222,
+      "usage_count": 226,
       "examples": [
         "2605.27028",
         "2604.01193",
@@ -10109,7 +10202,11 @@
         "2611.27376",
         "2611.28618",
         "2611.28719",
-        "2611.34756"
+        "2611.34756",
+        "2611.36826",
+        "2611.35321",
+        "2611.40952",
+        "2611.40408"
       ]
     },
     {
@@ -10220,11 +10317,12 @@
       "name": "panorama generation",
       "description": "Methods for generating or completing 360-degree panoramic images or videos from partial, perspective, or otherwise limited visual inputs, often using diffusion or other generative vision models.",
       "created_at": "2026-05-28T16:20:30Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2601.16192",
         "2603.04291",
-        "2607.08765"
+        "2607.08765",
+        "2611.37898"
       ]
     },
     {
@@ -10240,7 +10338,7 @@
       "name": "PEFT",
       "description": "Parameter-efficient finetuning methods and evaluations for adapting large language models while controlling trainable parameters, retention, and forgetting.",
       "created_at": "2026-05-28T05:38:59Z",
-      "usage_count": 40,
+      "usage_count": 41,
       "examples": [
         "2605.28819",
         "2604.01168",
@@ -10280,7 +10378,8 @@
         "2610.26802",
         "2611.10866",
         "2611.11318",
-        "2611.24654"
+        "2611.24654",
+        "2611.41224"
       ]
     },
     {
@@ -10315,7 +10414,7 @@
       "name": "physics-aware video generation",
       "description": "Methods for video generation or prediction that incorporate latent or explicit physical dynamics to improve physical plausibility and temporal consistency.",
       "created_at": "2026-05-28T06:53:45Z",
-      "usage_count": 24,
+      "usage_count": 25,
       "examples": [
         "2604.08503",
         "2604.19636",
@@ -10340,7 +10439,8 @@
         "2609.35134",
         "2611.12411",
         "2611.16748",
-        "2611.27963"
+        "2611.27963",
+        "2611.37090"
       ]
     },
     {
@@ -10802,16 +10902,17 @@
       "name": "recurrent vision transformers",
       "description": "Recurrent vision transformer architectures that reuse a single block across depths with depth-programmed experts (convex combinations of a shared expert bank) to achieve depth-specific transformations and elastic-depth deployment.",
       "created_at": "2026-10-10T06:48:25Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2610.12448"
+        "2610.12448",
+        "2611.37432"
       ]
     },
     {
       "name": "recursive self-improvement",
       "description": "Recursive self-improvement refers to methods where an LLM agent iteratively applies a fixed meta-operation to its own outputs to generate higher-level reasoning layers, enabling emergent depth without modifying the editing machinery.",
       "created_at": "2026-08-27T01:03:41Z",
-      "usage_count": 60,
+      "usage_count": 62,
       "examples": [
         "2608.24735",
         "2608.26530",
@@ -10872,7 +10973,9 @@
         "2611.30011",
         "2611.30965",
         "2611.34675",
-        "2611.21056"
+        "2611.21056",
+        "2611.24578",
+        "2611.38731"
       ]
     },
     {
@@ -11125,7 +11228,7 @@
       "name": "reward modeling",
       "description": "Methods for training or improving reward models that judge model outputs, especially using preference data, verification signals, rubrics, or auxiliary evaluators for alignment and reinforcement learning from feedback.",
       "created_at": "2026-05-28T07:12:33Z",
-      "usage_count": 38,
+      "usage_count": 40,
       "examples": [
         "2604.13618",
         "2604.24198",
@@ -11164,14 +11267,16 @@
         "2609.38847",
         "2610.27528",
         "2610.33512",
-        "2611.30627"
+        "2611.30627",
+        "2611.36487",
+        "2611.39795"
       ]
     },
     {
       "name": "RLVR optimization",
       "description": "Optimization methods specifically designed for reinforcement learning with verifiable rewards, including parameter-update schemes that exploit the structure of reward-driven language model adaptation.",
       "created_at": "2026-07-23T03:47:41Z",
-      "usage_count": 33,
+      "usage_count": 34,
       "examples": [
         "2607.19331",
         "2607.19790",
@@ -11205,7 +11310,8 @@
         "2610.16105",
         "2610.34921",
         "2611.13560",
-        "2611.17287"
+        "2611.17287",
+        "2611.37942"
       ]
     },
     {
@@ -11262,7 +11368,7 @@
       "name": "robot imitation learning",
       "description": "Methods that train robotic or physics-based agents to reproduce behaviors from demonstrations, videos, or trajectories, often for manipulation or embodied control tasks.",
       "created_at": "2026-05-28T07:26:16Z",
-      "usage_count": 24,
+      "usage_count": 26,
       "examples": [
         "2604.20841",
         "2604.19734",
@@ -11287,7 +11393,9 @@
         "2609.35690",
         "2610.25736",
         "2610.32093",
-        "2611.01729"
+        "2611.01729",
+        "2611.34043",
+        "2611.32622"
       ]
     },
     {
@@ -11316,6 +11424,15 @@
       "usage_count": 1,
       "examples": [
         "2606.25393"
+      ]
+    },
+    {
+      "name": "robot policy editing",
+      "description": "Methods that refine frozen pretrained robot policies with learned correction modules (editors) trained via online reinforcement learning, including cross-task transfer and generalization of such edits.",
+      "created_at": "2026-12-01T17:28:56Z",
+      "usage_count": 1,
+      "examples": [
+        "2611.38517"
       ]
     },
     {
@@ -11642,7 +11759,7 @@
       "name": "sim-to-real robot learning",
       "description": "Methods for training robot policies in simulation that transfer robustly to real-world hardware, often using domain randomization, dynamics uncertainty modeling, or zero-shot transfer techniques.",
       "created_at": "2026-05-28T09:11:59Z",
-      "usage_count": 16,
+      "usage_count": 17,
       "examples": [
         "2605.09789",
         "2602.12628",
@@ -11659,7 +11776,8 @@
         "2610.02788",
         "2610.12772",
         "2610.28950",
-        "2611.34671"
+        "2611.34671",
+        "2611.31098"
       ]
     },
     {
@@ -11715,9 +11833,10 @@
       "name": "sparse attention",
       "description": "Methods that restrict attention to sparse or block-structured patterns (including training-free attention reorganization for frozen models) to enable efficient, long-range context processing in transformers.",
       "created_at": "2026-11-26T09:33:53Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2611.32423"
+        "2611.32423",
+        "2611.37952"
       ]
     },
     {
@@ -11783,7 +11902,7 @@
       "name": "speculative decoding",
       "description": "Methods for accelerating autoregressive LLM inference using draft-and-verify generation, including draft models, draft trees, pruning, retrieval-assisted drafting, and verification-efficient decoding strategies.",
       "created_at": "2026-05-28T09:10:48Z",
-      "usage_count": 44,
+      "usage_count": 45,
       "examples": [
         "2605.20104",
         "2601.05167",
@@ -11828,7 +11947,8 @@
         "2611.22666",
         "2611.23835",
         "2611.26211",
-        "2611.28227"
+        "2611.28227",
+        "2611.37561"
       ]
     },
     {
@@ -12020,10 +12140,11 @@
       "name": "streaming 3D reconstruction",
       "description": "Research direction on online, causal 3D reconstruction from video streams under bounded memory and computation, typically using local temporal context, point map prediction, relative pose estimation, and sequential composition to recover global geometry while limiting accumulated drift over long horizons.",
       "created_at": "2026-09-02T06:35:55Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2608.27529",
-        "2609.04201"
+        "2609.04201",
+        "2611.36099"
       ]
     },
     {
@@ -12042,7 +12163,7 @@
       "name": "streaming video-language models",
       "description": "Methods for online video-language models that process incoming video streams causally and generate timely language reasoning or responses during playback, often optimizing latency, temporal coherence, and real-time interaction.",
       "created_at": "2026-05-28T18:34:15Z",
-      "usage_count": 22,
+      "usage_count": 23,
       "examples": [
         "2603.12262",
         "2603.11896",
@@ -12065,7 +12186,8 @@
         "2611.01120",
         "2611.17048",
         "2611.21366",
-        "2611.21553"
+        "2611.21553",
+        "2611.40933"
       ]
     },
     {
@@ -12942,7 +13064,7 @@
       "name": "video editing",
       "description": "Methods for editing generated or real videos with text or other controls while preserving structure, temporal coherence, and computational efficiency.",
       "created_at": "2026-05-28T07:32:47Z",
-      "usage_count": 34,
+      "usage_count": 36,
       "examples": [
         "2604.22586",
         "2605.06535",
@@ -12977,7 +13099,9 @@
         "2610.22744",
         "2610.36456",
         "2611.02737",
-        "2611.34941"
+        "2611.34941",
+        "2611.35430",
+        "2611.40295"
       ]
     },
     {
@@ -13055,7 +13179,7 @@
       "name": "video generation control",
       "description": "Methods for analyzing, steering, or correcting the temporal and semantic behavior of generated or real video sequences, including pacing control, retiming, and model-agnostic generation guidance.",
       "created_at": "2026-05-28T07:32:11Z",
-      "usage_count": 51,
+      "usage_count": 52,
       "examples": [
         "2604.22554",
         "2605.15182",
@@ -13107,7 +13231,8 @@
         "2611.04916",
         "2611.09894",
         "2611.32820",
-        "2611.34064"
+        "2611.34064",
+        "2611.41277"
       ]
     },
     {
@@ -13223,6 +13348,15 @@
       ]
     },
     {
+      "name": "video relighting",
+      "description": "Methods and systems for re-illumination of captured video, typically via generative video models conditioned on lighting representations or physically-based proxies, enabling control over light type, direction, and trajectory with temporal coherence.",
+      "created_at": "2026-12-01T17:05:55Z",
+      "usage_count": 1,
+      "examples": [
+        "2611.35735"
+      ]
+    },
+    {
       "name": "video representation learning",
       "description": "Methods for learning or constructing video embeddings that capture temporal dynamics, motion semantics, and other video-level properties for retrieval, comparison, or downstream understanding tasks.",
       "created_at": "2026-05-28T17:27:28Z",
@@ -13302,10 +13436,11 @@
       "name": "video temporal grounding",
       "description": "Methods for localizing language- or query-relevant temporal evidence intervals in videos, often using video-language or multimodal large language models to predict one or more time spans.",
       "created_at": "2026-07-21T17:03:32Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2607.17423",
-        "2610.18615"
+        "2610.18615",
+        "2611.37452"
       ]
     },
     {
@@ -13380,7 +13515,7 @@
       "name": "virtual try-on",
       "description": "Research on synthesizing realistic images of people wearing target garments, including garment-body alignment, appearance transfer, fit modeling, and datasets or models for virtual clothing try-on.",
       "created_at": "2026-05-28T06:52:29Z",
-      "usage_count": 8,
+      "usage_count": 9,
       "examples": [
         "2604.08526",
         "2604.19748",
@@ -13389,7 +13524,8 @@
         "2603.14153",
         "2606.26092",
         "2607.09362",
-        "2607.21694"
+        "2607.21694",
+        "2611.35956"
       ]
     },
     {
@@ -13606,7 +13742,7 @@
       "name": "vision-language-action models",
       "description": "Research on adapting vision-language representations into action-conditioned robotic policy models, including embodied supervision, robot trajectory pretraining, and parameter-efficient adaptation strategies for VLA initialization and control.",
       "created_at": "2026-05-28T05:55:45Z",
-      "usage_count": 138,
+      "usage_count": 139,
       "examples": [
         "2605.25802",
         "2603.25406",
@@ -13745,18 +13881,20 @@
         "2611.13685",
         "2611.29338",
         "2611.30149",
-        "2611.25595"
+        "2611.25595",
+        "2611.37854"
       ]
     },
     {
       "name": "visual affordance prediction",
       "description": "Methods and benchmarks for predicting action-relevant affordances from visual observations, often connecting scene perception, object grounding, and embodied AI decision making.",
       "created_at": "2026-05-28T18:39:28Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2603.15558",
         "2606.02551",
-        "2609.22332"
+        "2609.22332",
+        "2611.34067"
       ]
     },
     {
@@ -13989,12 +14127,13 @@
       "name": "voice agent benchmark evaluation",
       "description": "Evaluation methods and benchmarks for spoken conversational agents, focusing on multi-turn audio interaction, task completion, speech fidelity, turn-taking, user simulation, and robustness to voice-specific perturbations such as accents and noise.",
       "created_at": "2026-05-28T08:32:16Z",
-      "usage_count": 4,
+      "usage_count": 5,
       "examples": [
         "2605.13841",
         "2603.09881",
         "2609.31948",
-        "2609.32536"
+        "2609.32536",
+        "2611.34920"
       ]
     },
     {
@@ -14039,7 +14178,7 @@
       "name": "weight-space programming",
       "description": "Language models directly reading, debugging, and synthesizing the weights of trained or newly initialized neural networks through reasoning instead of gradient descent, including weight repair, fault correction, and from-scratch weight generation for small networks.",
       "created_at": "2026-11-13T07:47:18Z",
-      "usage_count": 7,
+      "usage_count": 8,
       "examples": [
         "2611.13758",
         "2611.22055",
@@ -14047,7 +14186,8 @@
         "2611.26408",
         "2611.26450",
         "2611.25476",
-        "2611.28833"
+        "2611.28833",
+        "2611.39858"
       ]
     },
     {
@@ -14066,7 +14206,7 @@
       "name": "world model benchmark evaluation",
       "description": "Benchmarks and evaluation toolkits for assessing interactive or generative world models under standardized scenes, actions, trajectories, and consistency metrics.",
       "created_at": "2026-05-28T07:29:13Z",
-      "usage_count": 45,
+      "usage_count": 46,
       "examples": [
         "2604.21686",
         "2605.03941",
@@ -14112,14 +14252,15 @@
         "2610.27100",
         "2611.01815",
         "2611.10771",
-        "2611.24408"
+        "2611.24408",
+        "2611.36088"
       ]
     },
     {
       "name": "world models",
       "description": "Models that learn to generate or predict interactive environment dynamics from observations and actions, often for simulation, planning, or embodied agent control.",
       "created_at": "2026-05-28T05:37:10Z",
-      "usage_count": 306,
+      "usage_count": 313,
       "examples": [
         "2605.28816",
         "2603.25240",
@@ -14424,7 +14565,14 @@
         "2611.34811",
         "2611.33925",
         "2611.32473",
-        "2611.34693"
+        "2611.34693",
+        "2611.35081",
+        "2611.35375",
+        "2611.32445",
+        "2611.28878",
+        "2611.37932",
+        "2611.38268",
+        "2611.39434"
       ]
     },
     {
