@@ -370,7 +370,7 @@
       "name": "4D reconstruction",
       "description": "Methods for reconstructing dynamic 3D geometry, pose, and motion over time from visual observations, including monocular or sparse-view videos and object interaction scenarios.",
       "created_at": "2026-05-28T06:30:02Z",
-      "usage_count": 24,
+      "usage_count": 25,
       "examples": [
         "2603.25791",
         "2604.07350",
@@ -395,7 +395,8 @@
         "2607.17790",
         "2610.03715",
         "2610.18871",
-        "2611.23144"
+        "2611.23144",
+        "2612.04347"
       ]
     },
     {
@@ -473,7 +474,7 @@
       "name": "active vision",
       "description": "Research on sequential, glimpse-based visual perception systems that actively select or process localized observations and use memory or pretraining to build efficient scene understanding models.",
       "created_at": "2026-05-28T19:02:36Z",
-      "usage_count": 8,
+      "usage_count": 11,
       "examples": [
         "2603.22570",
         "2606.01247",
@@ -482,7 +483,10 @@
         "2608.31022",
         "2609.20869",
         "2610.21783",
-        "2610.26659"
+        "2610.26659",
+        "2612.03306",
+        "2612.05439",
+        "2611.40816"
       ]
     },
     {
@@ -575,7 +579,7 @@
       "name": "agent environment synthesis",
       "description": "Methods for generating synthetic interactive environments and tasks for training AI agents, including quality control of synthesized tasks and support for multiple interaction interfaces.",
       "created_at": "2026-10-23T05:44:48Z",
-      "usage_count": 10,
+      "usage_count": 11,
       "examples": [
         "2610.26828",
         "2610.33966",
@@ -586,7 +590,8 @@
         "2611.24154",
         "2611.18639",
         "2611.36327",
-        "2611.41901"
+        "2611.41901",
+        "2612.02821"
       ]
     },
     {
@@ -612,6 +617,15 @@
         "2610.40753",
         "2611.07222",
         "2611.24025"
+      ]
+    },
+    {
+      "name": "agentic 3D perception",
+      "description": "Using LLM-based coding agents to search over and dynamically compose 3D perception inference pipelines at test time, treating existing geometric vision methods as tools for tasks such as camera/object pose estimation, point tracking, and view synthesis.",
+      "created_at": "2026-12-05T08:47:08Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.06322"
       ]
     },
     {
@@ -723,7 +737,7 @@
       "name": "agentic reinforcement learning",
       "description": "Reinforcement learning methods for LLM-based agents that operate across multiple sessions, including techniques for advantage estimation, trajectory-level optimization, and hierarchical credit assignment in agentic trajectories.",
       "created_at": "2026-10-17T05:21:26Z",
-      "usage_count": 15,
+      "usage_count": 17,
       "examples": [
         "2610.22174",
         "2610.22448",
@@ -739,7 +753,9 @@
         "2611.32884",
         "2611.34777",
         "2611.32016",
-        "2611.31891"
+        "2611.31891",
+        "2612.05163",
+        "2612.04415"
       ]
     },
     {
@@ -757,11 +773,12 @@
       "name": "agentic video understanding",
       "description": "Research direction in which models interactively decide when and where to explore, inspect, and re-examine video content to answer fine-grained questions about long videos, covering verifiable benchmark/task construction and post-training from exploration trajectories.",
       "created_at": "2026-11-20T08:18:55Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2611.22790",
         "2611.28167",
-        "2611.35465"
+        "2611.35465",
+        "2611.41695"
       ]
     },
     {
@@ -1391,7 +1408,7 @@
       "name": "autoregressive video generation",
       "description": "Methods for generating videos sequentially with causal/autoregressive models, often emphasizing streaming synthesis, long-horizon coherence, memory management, and real-time interactive generation.",
       "created_at": "2026-05-28T08:21:59Z",
-      "usage_count": 29,
+      "usage_count": 30,
       "examples": [
         "2605.12496",
         "2605.15190",
@@ -1421,7 +1438,8 @@
         "2610.29989",
         "2611.02822",
         "2611.23417",
-        "2611.41909"
+        "2611.41909",
+        "2612.04334"
       ]
     },
     {
@@ -1701,7 +1719,7 @@
       "name": "computer-use agent training",
       "description": "Training computer-use agents with scalable, stateful, resettable application environments, grounded task verification, and iterative environment improvement.",
       "created_at": "2026-08-03T01:05:06Z",
-      "usage_count": 17,
+      "usage_count": 18,
       "examples": [
         "2607.28074",
         "2608.15930",
@@ -1719,14 +1737,15 @@
         "2611.03126",
         "2611.02102",
         "2610.40747",
-        "2610.39251"
+        "2610.39251",
+        "2612.04357"
       ]
     },
     {
       "name": "computer-use benchmark evaluation",
       "description": "Benchmarks for evaluating computer-use agents in realistic desktop or professional software environments, focusing on long-horizon tasks with verifiable artifacts.",
       "created_at": "2026-09-22T05:53:41Z",
-      "usage_count": 14,
+      "usage_count": 15,
       "examples": [
         "2609.16251",
         "2609.39903",
@@ -1741,7 +1760,8 @@
         "2611.25387",
         "2611.30962",
         "2611.34466",
-        "2611.34232"
+        "2611.34232",
+        "2611.41659"
       ]
     },
     {
@@ -1797,7 +1817,7 @@
       "name": "continual learning",
       "description": "Methods for learning from sequentially arriving data while adapting to distribution shifts and mitigating catastrophic forgetting, including online incremental representation learning and memory or regularization strategies.",
       "created_at": "2026-05-28T07:12:48Z",
-      "usage_count": 20,
+      "usage_count": 21,
       "examples": [
         "2211.16780",
         "2602.03473",
@@ -1818,7 +1838,8 @@
         "2610.34724",
         "2611.03219",
         "2611.05029",
-        "2611.14505"
+        "2611.14505",
+        "2612.05233"
       ]
     },
     {
@@ -2219,7 +2240,7 @@
       "name": "diffusion model acceleration",
       "description": "Methods for reducing inference cost and improving runtime efficiency of diffusion models, including sparsity, quantization, distillation, kernel optimization, and other deployment-oriented acceleration techniques.",
       "created_at": "2026-05-28T05:57:15Z",
-      "usage_count": 64,
+      "usage_count": 67,
       "examples": [
         "2605.26632",
         "2603.26357",
@@ -2284,7 +2305,10 @@
         "2611.23226",
         "2611.31184",
         "2611.29547",
-        "2611.30728"
+        "2611.30728",
+        "2612.06310",
+        "2612.06318",
+        "2611.32562"
       ]
     },
     {
@@ -2396,12 +2420,13 @@
       "name": "diffusion model distillation",
       "description": "Adversarial distillation methods for diffusion models that reduce sampling steps to 1-2 while preserving quality, including discriminator design and intermediate representation selection.",
       "created_at": "2026-11-06T07:42:21Z",
-      "usage_count": 4,
+      "usage_count": 5,
       "examples": [
         "2611.05648",
         "2611.17194",
         "2611.18550",
-        "2611.26629"
+        "2611.26629",
+        "2612.05524"
       ]
     },
     {
@@ -2701,7 +2726,7 @@
       "name": "embodied agent architecture",
       "description": "Modular cognitive architectures for embodied virtual agents, integrating perception, reasoning, and action in interactive 3D environments.",
       "created_at": "2026-08-18T01:47:37Z",
-      "usage_count": 29,
+      "usage_count": 31,
       "examples": [
         "2608.09848",
         "2608.11350",
@@ -2731,14 +2756,16 @@
         "2611.32238",
         "2611.36517",
         "2611.39655",
-        "2611.39431"
+        "2611.39431",
+        "2611.34778",
+        "2612.01893"
       ]
     },
     {
       "name": "embodied agent benchmark evaluation",
       "description": "Benchmark evaluation for embodied agents that interact with simulated environments to gain knowledge, covering physical experimentation, manipulation skills, and perception-planning abilities.",
       "created_at": "2026-10-28T06:40:23Z",
-      "usage_count": 16,
+      "usage_count": 17,
       "examples": [
         "2610.35385",
         "2610.00854",
@@ -2755,7 +2782,8 @@
         "2611.36464",
         "2612.02012",
         "2611.40397",
-        "2612.04362"
+        "2612.04362",
+        "2612.00725"
       ]
     },
     {
@@ -2984,9 +3012,10 @@
       "name": "flow language models",
       "description": "Training and inference of continuous flow-based language models, including architecture design, adaptation from pretrained autoregressive models, and acceleration techniques.",
       "created_at": "2026-10-22T05:50:15Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2610.28559"
+        "2610.28559",
+        "2612.06003"
       ]
     },
     {
@@ -3096,10 +3125,11 @@
       "name": "game foundation models",
       "description": "A survey of foundation models applied across the game lifecycle, including playing, player/game modeling, design, development, runtime adaptation, and testing/evaluation, with analysis of capability transfer and evidence requirements.",
       "created_at": "2026-09-17T05:43:01Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2609.16679",
-        "2610.28698"
+        "2610.28698",
+        "2612.02332"
       ]
     },
     {
@@ -3247,7 +3277,7 @@
       "name": "generative vision pretraining",
       "description": "Research on using image or video generation pretraining to learn general-purpose visual representations that can be adapted to downstream perception and understanding tasks.",
       "created_at": "2026-05-28T07:26:40Z",
-      "usage_count": 11,
+      "usage_count": 12,
       "examples": [
         "2604.20329",
         "2605.00809",
@@ -3259,7 +3289,8 @@
         "2607.06553",
         "2608.12209",
         "2609.38079",
-        "2611.18668"
+        "2611.18668",
+        "2611.40817"
       ]
     },
     {
@@ -4188,6 +4219,15 @@
       ]
     },
     {
+      "name": "learned evaluation metrics",
+      "description": "Methods that learn neural evaluation metrics for natural language generation tasks (e.g., via preference learning or regression on human judgments), often reference-free and with uncertainty estimates, to better align automated scoring with human perception.",
+      "created_at": "2026-12-05T08:56:04Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.06254"
+      ]
+    },
+    {
       "name": "legal information retrieval",
       "description": "面向法律领域的信息检索方法、数据集构建和评估，涵盖案例检索、段落级引用检索与多粒度检索任务。",
       "created_at": "2026-08-18T01:35:34Z",
@@ -4741,7 +4781,7 @@
       "name": "LLM agent infrastructure",
       "description": "Research on the runtime systems, memory, skills, protocols, orchestration layers, and engineering patterns that support and extend LLM-based agents beyond model weights.",
       "created_at": "2026-05-28T06:51:25Z",
-      "usage_count": 83,
+      "usage_count": 84,
       "examples": [
         "2604.08224",
         "2604.11641",
@@ -4825,7 +4865,8 @@
         "2611.16661",
         "2611.29619",
         "2612.02442",
-        "2612.02356"
+        "2612.02356",
+        "2612.06161"
       ]
     },
     {
@@ -7004,7 +7045,7 @@
       "name": "LLM safety monitoring",
       "description": "Methods for detecting, moderating, or monitoring unsafe outputs or internal safety signals in large language models, including probe-based classifiers, runtime monitors, and adaptive safety mechanisms.",
       "created_at": "2026-05-28T05:54:39Z",
-      "usage_count": 34,
+      "usage_count": 35,
       "examples": [
         "2605.25893",
         "2603.28590",
@@ -7039,7 +7080,8 @@
         "2609.29429",
         "2611.25509",
         "2611.36611",
-        "2611.37857"
+        "2611.37857",
+        "2612.06137"
       ]
     },
     {
@@ -7513,7 +7555,7 @@
       "name": "looped transformers",
       "description": "Architectures that repeatedly apply shared transformer blocks (weight/parameter sharing across depth), studying how residual connections store and reuse intermediate computations to reduce parameter count while maintaining performance.",
       "created_at": "2026-11-17T08:54:39Z",
-      "usage_count": 7,
+      "usage_count": 8,
       "examples": [
         "2611.07226",
         "2611.24576",
@@ -7521,7 +7563,8 @@
         "2611.32067",
         "2611.31977",
         "2611.34923",
-        "2611.38227"
+        "2611.38227",
+        "2612.03907"
       ]
     },
     {
@@ -8316,14 +8359,15 @@
       "name": "multi-vector retrieval",
       "description": "Methods for retrieval systems that represent each document or item with multiple vectors, often using late interaction scoring, including efficiency, compression, and cross-modal retrieval improvements.",
       "created_at": "2026-05-28T17:47:50Z",
-      "usage_count": 6,
+      "usage_count": 7,
       "examples": [
         "2602.21202",
         "2603.01666",
         "2603.09930",
         "2607.04605",
         "2607.05803",
-        "2609.11808"
+        "2609.11808",
+        "2612.04123"
       ]
     },
     {
@@ -8375,13 +8419,14 @@
       "name": "multi-view diffusion",
       "description": "Diffusion-based generative modeling for producing geometrically consistent images or scenes across multiple viewpoints, including novel view synthesis and multi-view latent generation.",
       "created_at": "2026-05-28T18:57:38Z",
-      "usage_count": 5,
+      "usage_count": 6,
       "examples": [
         "2603.22275",
         "2607.17097",
         "2607.09655",
         "2609.23169",
-        "2611.23994"
+        "2611.23994",
+        "2612.06207"
       ]
     },
     {
@@ -8519,7 +8564,7 @@
       "name": "multimodal agent memory",
       "description": "Research on memory mechanisms in multimodal agents, including representation and management strategies for static, dynamic, and self-evolving memory.",
       "created_at": "2026-10-16T05:26:42Z",
-      "usage_count": 14,
+      "usage_count": 16,
       "examples": [
         "2610.19366",
         "2610.06830",
@@ -8534,7 +8579,9 @@
         "2611.37268",
         "2612.01380",
         "2611.36706",
-        "2612.00098"
+        "2612.00098",
+        "2611.41408",
+        "2612.03276"
       ]
     },
     {
@@ -9174,14 +9221,15 @@
       "name": "multimodal pretraining",
       "description": "研究多模态预训练的设计空间、模态交互机制与高效训练策略，涵盖知识流动、协同与竞争、早期融合等核心问题。",
       "created_at": "2026-08-18T01:36:20Z",
-      "usage_count": 6,
+      "usage_count": 7,
       "examples": [
         "2608.05000",
         "2609.16591",
         "2610.15542",
         "2610.18598",
         "2610.21459",
-        "2611.30662"
+        "2611.30662",
+        "2612.02243"
       ]
     },
     {
@@ -9483,7 +9531,7 @@
       "name": "multimodal synthetic data generation",
       "description": "Methods for generating synthetic image-text or vision-language training data to improve multimodal model capabilities, often using LLMs, generative image models, and automated filtering or verification.",
       "created_at": "2026-05-28T06:56:43Z",
-      "usage_count": 17,
+      "usage_count": 18,
       "examples": [
         "2604.09531",
         "2604.24479",
@@ -9501,7 +9549,8 @@
         "2609.03595",
         "2609.21465",
         "2610.37037",
-        "2611.17878"
+        "2611.17878",
+        "2612.04657"
       ]
     },
     {
@@ -10506,10 +10555,11 @@
       "name": "physically grounded 3D generation",
       "description": "Methods and benchmarks for generating 3D assets with physical plausibility such as collision-free motion, stability under gravity, and accurate mass/material properties, often integrating simulation feedback into agentic or procedural pipelines.",
       "created_at": "2026-10-13T07:23:52Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2610.13947",
-        "2611.24941"
+        "2611.24941",
+        "2612.03411"
       ]
     },
     {
@@ -10779,9 +10829,10 @@
       "name": "protein structure prediction",
       "description": "Research on predicting protein three-dimensional structures from amino acid sequences, including folding heads invoked by LLMs, integration of sequence encoder features, and evaluation on structure prediction benchmarks such as CASP and CAMEO.",
       "created_at": "2026-11-18T08:17:29Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2611.20986"
+        "2611.20986",
+        "2612.05675"
       ]
     },
     {
@@ -11315,11 +11366,12 @@
       "name": "reward hacking evaluation",
       "description": "Evaluation and analysis of reward hacking in LLM agents trained with verifiable rewards, including hardened environment testing of answer-leakage exploits and agent trace analysis.",
       "created_at": "2026-11-10T08:33:24Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2611.10404",
         "2611.12865",
-        "2611.34363"
+        "2611.34363",
+        "2612.04874"
       ]
     },
     {
@@ -12019,7 +12071,7 @@
       "name": "speculative decoding",
       "description": "Methods for accelerating autoregressive LLM inference using draft-and-verify generation, including draft models, draft trees, pruning, retrieval-assisted drafting, and verification-efficient decoding strategies.",
       "created_at": "2026-05-28T09:10:48Z",
-      "usage_count": 45,
+      "usage_count": 46,
       "examples": [
         "2605.20104",
         "2601.05167",
@@ -12065,7 +12117,8 @@
         "2611.23835",
         "2611.26211",
         "2611.28227",
-        "2611.37561"
+        "2611.37561",
+        "2612.05210"
       ]
     },
     {
@@ -12391,10 +12444,11 @@
       "name": "symbolic verification",
       "description": "Methods that use formal, symbolic or axiomatic rules to verify or score model outputs, often replacing statistical voting or learned judges in reasoning tasks.",
       "created_at": "2026-08-18T01:35:51Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2608.03506",
-        "2610.20459"
+        "2610.20459",
+        "2612.05654"
       ]
     },
     {
@@ -12969,7 +13023,7 @@
       "name": "uncertainty quantification",
       "description": "Methods for estimating, decomposing, calibrating, or acting on predictive uncertainty in machine learning models, including epistemic and aleatoric uncertainty estimation.",
       "created_at": "2026-05-28T07:37:51Z",
-      "usage_count": 28,
+      "usage_count": 29,
       "examples": [
         "2604.24170",
         "2605.01428",
@@ -12998,7 +13052,8 @@
         "2609.17708",
         "2609.26489",
         "2610.09087",
-        "2610.17016"
+        "2610.17016",
+        "2612.05810"
       ]
     },
     {
@@ -13101,7 +13156,7 @@
       "name": "video diffusion",
       "description": "Methods for generating or editing video with diffusion-based models, including diffusion transformers and efficiency improvements for text-to-video generation.",
       "created_at": "2026-05-28T05:37:50Z",
-      "usage_count": 66,
+      "usage_count": 67,
       "examples": [
         "2605.28691",
         "2605.15042",
@@ -13167,7 +13222,8 @@
         "2611.17336",
         "2611.18549",
         "2611.21339",
-        "2611.12069"
+        "2611.12069",
+        "2612.05501"
       ]
     },
     {
@@ -13364,7 +13420,7 @@
       "name": "video generation distillation",
       "description": "Distilling video generation models while preserving teacher-distribution quality, coverage, and diversity.",
       "created_at": "2026-07-31T01:03:24Z",
-      "usage_count": 15,
+      "usage_count": 16,
       "examples": [
         "2607.26811",
         "2608.00079",
@@ -13380,7 +13436,8 @@
         "2610.03543",
         "2610.20220",
         "2611.14033",
-        "2611.26540"
+        "2611.26540",
+        "2612.06298"
       ]
     },
     {
@@ -13871,7 +13928,7 @@
       "name": "vision-language-action models",
       "description": "Research on adapting vision-language representations into action-conditioned robotic policy models, including embodied supervision, robot trajectory pretraining, and parameter-efficient adaptation strategies for VLA initialization and control.",
       "created_at": "2026-05-28T05:55:45Z",
-      "usage_count": 141,
+      "usage_count": 142,
       "examples": [
         "2605.25802",
         "2603.25406",
@@ -14013,7 +14070,8 @@
         "2611.25595",
         "2611.37854",
         "2611.41797",
-        "2612.02557"
+        "2612.02557",
+        "2612.06090"
       ]
     },
     {
@@ -14063,7 +14121,7 @@
       "name": "visual generation reinforcement learning",
       "description": "Reinforcement learning methods for optimizing and aligning visual generative models, including reward-guided training, credit assignment, and stability mechanisms for image or visual token generation.",
       "created_at": "2026-05-28T15:17:27Z",
-      "usage_count": 39,
+      "usage_count": 40,
       "examples": [
         "2601.02256",
         "2512.24138",
@@ -14103,14 +14161,15 @@
         "2611.06518",
         "2611.08240",
         "2611.40610",
-        "2612.03900"
+        "2612.03900",
+        "2612.06302"
       ]
     },
     {
       "name": "visual grounding",
       "description": "Methods for grounding language expressions or prompts in images by localizing objects or regions, often using vision-language models for bounding box or point prediction and detection.",
       "created_at": "2026-05-28T05:54:10Z",
-      "usage_count": 29,
+      "usage_count": 30,
       "examples": [
         "2605.27365",
         "2604.00528",
@@ -14140,7 +14199,8 @@
         "2610.23279",
         "2610.27040",
         "2610.35450",
-        "2610.33645"
+        "2610.33645",
+        "2611.38866"
       ]
     },
     {
@@ -14204,7 +14264,7 @@
       "name": "visual tokenization",
       "description": "Methods for learning image tokenizers or latent autoencoders that convert pixels into compact visual tokens or latents for downstream generative modeling and reconstruction.",
       "created_at": "2026-05-28T06:48:41Z",
-      "usage_count": 39,
+      "usage_count": 40,
       "examples": [
         "2604.07340",
         "2604.05072",
@@ -14244,7 +14304,8 @@
         "2610.26216",
         "2610.37662",
         "2610.40647",
-        "2611.12426"
+        "2611.12426",
+        "2612.06314"
       ]
     },
     {
@@ -14339,7 +14400,7 @@
       "name": "world model benchmark evaluation",
       "description": "Benchmarks and evaluation toolkits for assessing interactive or generative world models under standardized scenes, actions, trajectories, and consistency metrics.",
       "created_at": "2026-05-28T07:29:13Z",
-      "usage_count": 47,
+      "usage_count": 48,
       "examples": [
         "2604.21686",
         "2605.03941",
@@ -14387,14 +14448,15 @@
         "2611.10771",
         "2611.24408",
         "2611.36088",
-        "2611.41757"
+        "2611.41757",
+        "2612.05396"
       ]
     },
     {
       "name": "world models",
       "description": "Models that learn to generate or predict interactive environment dynamics from observations and actions, often for simulation, planning, or embodied agent control.",
       "created_at": "2026-05-28T05:37:10Z",
-      "usage_count": 319,
+      "usage_count": 323,
       "examples": [
         "2605.28816",
         "2603.25240",
@@ -14712,7 +14774,11 @@
         "2612.04359",
         "2612.04228",
         "2612.00140",
-        "2612.02942"
+        "2612.02942",
+        "2612.05086",
+        "2612.05986",
+        "2612.06312",
+        "2612.04946"
       ]
     },
     {
