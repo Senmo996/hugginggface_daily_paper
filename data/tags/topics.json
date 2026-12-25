@@ -104,9 +104,10 @@
       "name": "3D geometric foundation models",
       "description": "End-to-end feedforward foundation models that jointly predict 3D/4D scene geometry and entity-level understanding (e.g., instance/entity masks) directly from multi-view images or videos, using learned object queries instead of post-hoc clustering.",
       "created_at": "2026-12-01T17:10:20Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2611.35909"
+        "2611.35909",
+        "2612.38632"
       ]
     },
     {
@@ -267,11 +268,12 @@
       "name": "3D segmentation",
       "description": "Methods for segmenting 3D objects, scenes, meshes, voxels, or point clouds into semantic or part-level regions, including approaches that leverage generative priors, limited supervision, or multimodal guidance.",
       "created_at": "2026-05-28T18:43:27Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2603.16869",
         "2603.23478",
-        "2608.01492"
+        "2608.01492",
+        "2612.33904"
       ]
     },
     {
@@ -360,7 +362,7 @@
       "name": "3D-aware video editing",
       "description": "Methods for editing videos with explicit or implicit 3D scene structure, geometry consistency, and lighting-aware transformations, often used for controllable scene appearance changes and data augmentation.",
       "created_at": "2026-05-28T06:29:49Z",
-      "usage_count": 7,
+      "usage_count": 8,
       "examples": [
         "2603.26546",
         "2603.29092",
@@ -368,7 +370,8 @@
         "2604.17565",
         "2602.11769",
         "2603.23462",
-        "2612.10888"
+        "2612.10888",
+        "2612.39604"
       ]
     },
     {
@@ -529,10 +532,19 @@
       ]
     },
     {
+      "name": "active speaker detection",
+      "description": "利用音视频同步信号确定视频中谁在何时说话的研究方向,涵盖从全帧视频端到端进行主动说话人检测、可见说话人定位以及音视频说话人日志的方法与基准。",
+      "created_at": "2026-12-25T07:33:57Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.35372"
+      ]
+    },
+    {
       "name": "active vision",
       "description": "Research on sequential, glimpse-based visual perception systems that actively select or process localized observations and use memory or pretraining to build efficient scene understanding models.",
       "created_at": "2026-05-28T19:02:36Z",
-      "usage_count": 12,
+      "usage_count": 13,
       "examples": [
         "2603.22570",
         "2606.01247",
@@ -545,7 +557,8 @@
         "2612.03306",
         "2612.05439",
         "2611.40816",
-        "2612.25719"
+        "2612.25719",
+        "2612.20083"
       ]
     },
     {
@@ -901,9 +914,10 @@
       "name": "AI assistant web traffic analysis",
       "description": "基于服务器日志的实证测量研究，分析AI助手代理与爬虫如何抓取网页并向网站引导推荐流量，及其对站点所有者和搜索索引生态的影响。",
       "created_at": "2026-12-04T01:58:02Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2611.41860"
+        "2611.41860",
+        "2612.28568"
       ]
     },
     {
@@ -1100,12 +1114,13 @@
       "name": "asynchronous reinforcement learning",
       "description": "Reinforcement learning methods and systems that decouple rollout generation from optimization, with techniques for handling policy lag, stale trajectories, and distributed update stability.",
       "created_at": "2026-07-23T03:47:15Z",
-      "usage_count": 4,
+      "usage_count": 5,
       "examples": [
         "2607.18722",
         "2607.21653",
         "2610.20256",
-        "2612.27713"
+        "2612.27713",
+        "2612.39594"
       ]
     },
     {
@@ -1905,7 +1920,7 @@
       "name": "computer-use benchmark evaluation",
       "description": "Benchmarks for evaluating computer-use agents in realistic desktop or professional software environments, focusing on long-horizon tasks with verifiable artifacts.",
       "created_at": "2026-09-22T05:53:41Z",
-      "usage_count": 16,
+      "usage_count": 17,
       "examples": [
         "2609.16251",
         "2609.39903",
@@ -1922,7 +1937,8 @@
         "2611.34466",
         "2611.34232",
         "2611.41659",
-        "2612.11116"
+        "2612.11116",
+        "2612.39766"
       ]
     },
     {
@@ -1979,7 +1995,7 @@
       "name": "continual learning",
       "description": "Methods for learning from sequentially arriving data while adapting to distribution shifts and mitigating catastrophic forgetting, including online incremental representation learning and memory or regularization strategies.",
       "created_at": "2026-05-28T07:12:48Z",
-      "usage_count": 21,
+      "usage_count": 22,
       "examples": [
         "2211.16780",
         "2602.03473",
@@ -2001,7 +2017,8 @@
         "2611.03219",
         "2611.05029",
         "2611.14505",
-        "2612.05233"
+        "2612.05233",
+        "2612.32044"
       ]
     },
     {
@@ -2982,7 +2999,7 @@
       "name": "embodied agent benchmark evaluation",
       "description": "Benchmark evaluation for embodied agents that interact with simulated environments to gain knowledge, covering physical experimentation, manipulation skills, and perception-planning abilities.",
       "created_at": "2026-10-28T06:40:23Z",
-      "usage_count": 24,
+      "usage_count": 25,
       "examples": [
         "2610.35385",
         "2610.00854",
@@ -3007,7 +3024,8 @@
         "2612.29393",
         "2612.35038",
         "2612.33569",
-        "2612.37516"
+        "2612.37516",
+        "2612.34004"
       ]
     },
     {
@@ -3204,9 +3222,10 @@
       "name": "few-shot learning",
       "description": "Few-shot image classification methods that learn from very few labeled examples per class, emphasizing sample and parameter efficiency.",
       "created_at": "2026-09-24T05:54:30Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2609.22323"
+        "2609.22323",
+        "2612.23287"
       ]
     },
     {
@@ -3356,9 +3375,10 @@
       "name": "full-duplex audio-visual interaction",
       "description": "Research direction on full-duplex audio-visual interaction, where real-time assistants continuously integrate audio and visual streams to decide when to change or preserve their behavior, including benchmarking and evaluation of such interaction systems.",
       "created_at": "2026-12-17T06:53:49Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2612.11004"
+        "2612.11004",
+        "2612.38500"
       ]
     },
     {
@@ -4594,7 +4614,7 @@
       "name": "linear attention",
       "description": "A method family replacing quadratic softmax attention with recurrent fast-weight state updates, covering normalized first-order / delta-rule linear attention, fast-weight memories, and state-space-style sequence models with efficient parallel forms.",
       "created_at": "2026-09-02T06:36:43Z",
-      "usage_count": 13,
+      "usage_count": 14,
       "examples": [
         "2608.27763",
         "2609.07816",
@@ -4608,7 +4628,8 @@
         "2611.08376",
         "2611.34051",
         "2611.33257",
-        "2612.18631"
+        "2612.18631",
+        "2612.38228"
       ]
     },
     {
@@ -4738,7 +4759,7 @@
       "name": "LLM agent benchmark evaluation",
       "description": "Benchmarks and evaluation protocols for assessing LLM-based agents on interactive capabilities such as personalization, proactivity, memory use, tool use, and long-horizon decision-making.",
       "created_at": "2026-05-28T05:56:31Z",
-      "usage_count": 277,
+      "usage_count": 278,
       "examples": [
         "2605.27141",
         "2605.24219",
@@ -5016,7 +5037,8 @@
         "2612.34082",
         "2612.35410",
         "2612.33171",
-        "2612.33016"
+        "2612.33016",
+        "2612.34691"
       ]
     },
     {
@@ -5121,7 +5143,7 @@
       "name": "LLM agent infrastructure",
       "description": "Research on the runtime systems, memory, skills, protocols, orchestration layers, and engineering patterns that support and extend LLM-based agents beyond model weights.",
       "created_at": "2026-05-28T06:51:25Z",
-      "usage_count": 89,
+      "usage_count": 91,
       "examples": [
         "2604.08224",
         "2604.11641",
@@ -5211,7 +5233,9 @@
         "2612.17597",
         "2612.18082",
         "2612.20556",
-        "2612.27680"
+        "2612.27680",
+        "2612.29884",
+        "2612.39690"
       ]
     },
     {
@@ -5558,7 +5582,7 @@
       "name": "LLM agent training",
       "description": "Training methods for LLM-based agents, including fine-grained credit assignment, reward shaping, and step-level supervision to improve long-horizon task performance.",
       "created_at": "2026-08-18T01:36:14Z",
-      "usage_count": 35,
+      "usage_count": 37,
       "examples": [
         "2608.05102",
         "2608.06113",
@@ -5594,7 +5618,9 @@
         "2611.04277",
         "2611.37943",
         "2611.35460",
-        "2612.31328"
+        "2612.31328",
+        "2612.39625",
+        "2612.38896"
       ]
     },
     {
@@ -6603,7 +6629,7 @@
       "name": "LLM memory",
       "description": "Methods and evaluations for storing, updating, retrieving, debugging, or optimizing persistent and long-context memory mechanisms in large language model systems.",
       "created_at": "2026-05-28T05:37:30Z",
-      "usage_count": 177,
+      "usage_count": 179,
       "examples": [
         "2605.28732",
         "2605.28773",
@@ -6778,7 +6804,9 @@
         "2612.24873",
         "2612.27029",
         "2612.30884",
-        "2612.34253"
+        "2612.34253",
+        "2612.37536",
+        "2612.38570"
       ]
     },
     {
@@ -6926,7 +6954,7 @@
       "name": "LLM post-training",
       "description": "Methods for adapting large language models to downstream tasks through staged training procedures, often combining supervised fine-tuning with reinforcement learning on task-specific data.",
       "created_at": "2026-08-18T01:32:17Z",
-      "usage_count": 22,
+      "usage_count": 23,
       "examples": [
         "2608.01862",
         "2608.03972",
@@ -6949,7 +6977,8 @@
         "2611.26510",
         "2612.09708",
         "2612.25636",
-        "2612.25872"
+        "2612.25872",
+        "2612.38888"
       ]
     },
     {
@@ -8009,7 +8038,7 @@
       "name": "looped transformers",
       "description": "Architectures that repeatedly apply shared transformer blocks (weight/parameter sharing across depth), studying how residual connections store and reuse intermediate computations to reduce parameter count while maintaining performance.",
       "created_at": "2026-11-17T08:54:39Z",
-      "usage_count": 11,
+      "usage_count": 12,
       "examples": [
         "2611.07226",
         "2611.24576",
@@ -8021,7 +8050,8 @@
         "2612.03907",
         "2612.13385",
         "2612.25599",
-        "2612.35519"
+        "2612.35519",
+        "2612.39608"
       ]
     },
     {
@@ -8151,7 +8181,7 @@
       "name": "medical image segmentation",
       "description": "Methods and evaluations for segmenting anatomical or pathological structures in medical images, including training strategies for class imbalance, limited data, and robustness.",
       "created_at": "2026-05-28T09:31:58Z",
-      "usage_count": 14,
+      "usage_count": 16,
       "examples": [
         "2605.20405",
         "2601.10124",
@@ -8166,7 +8196,9 @@
         "2609.15524",
         "2609.28327",
         "2611.13425",
-        "2611.36109"
+        "2611.36109",
+        "2612.39464",
+        "2612.39286"
       ]
     },
     {
@@ -8872,7 +8904,7 @@
       "name": "multi-view 3D reconstruction",
       "description": "Methods for reconstructing 3D scene geometry from multiple images or views, including robust feed-forward reconstruction and feature-space restoration under degraded imaging conditions.",
       "created_at": "2026-05-28T05:54:31Z",
-      "usage_count": 32,
+      "usage_count": 34,
       "examples": [
         "2605.26230",
         "2604.01479",
@@ -8905,7 +8937,9 @@
         "2612.10398",
         "2612.15485",
         "2612.30758",
-        "2612.22925"
+        "2612.22925",
+        "2612.39740",
+        "2612.35478"
       ]
     },
     {
@@ -9240,7 +9274,7 @@
       "name": "multimodal benchmark evaluation",
       "description": "Evaluation methods and benchmarks for assessing multimodal models, including vision-language model robustness, generalization, and reasoning under controlled dataset variations.",
       "created_at": "2026-05-28T05:38:43Z",
-      "usage_count": 203,
+      "usage_count": 204,
       "examples": [
         "2605.27311",
         "2605.26396",
@@ -9442,7 +9476,8 @@
         "2612.13820",
         "2612.20218",
         "2612.19105",
-        "2612.34255"
+        "2612.34255",
+        "2612.39200"
       ]
     },
     {
@@ -10316,6 +10351,15 @@
       ]
     },
     {
+      "name": "neural combinatorial optimization",
+      "description": "Learned neural methods for solving combinatorial optimization problems on graphs, including neural solvers and learned local update rules that compete with classical heuristics and transfer to unseen graph families.",
+      "created_at": "2026-12-25T07:31:15Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.37874"
+      ]
+    },
+    {
       "name": "neural compression",
       "description": "Neural network based lossy or learned compression methods that optimize rate-distortion trade-offs for images, audio, sensor signals, or other modalities, including neural codecs and learned tokenizers.",
       "created_at": "2026-05-28T08:08:48Z",
@@ -10551,6 +10595,15 @@
       "usage_count": 1,
       "examples": [
         "2603.08397"
+      ]
+    },
+    {
+      "name": "novel view synthesis",
+      "description": "Research on synthesizing new views of a scene from multi-view or sparse-view inputs, including feed-forward NVS models, 3DGS-based rendering pipelines, and scalability techniques such as view compression and anchor selection for dense input views.",
+      "created_at": "2026-12-25T07:25:54Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.38455"
       ]
     },
     {
@@ -11243,10 +11296,20 @@
       "name": "predictive representation learning",
       "description": "Theoretical and empirical analysis of feature selection in joint-embedding predictive architectures (JEPA), focusing on how feature set relationships affect learned representations.",
       "created_at": "2026-10-27T06:04:29Z",
-      "usage_count": 2,
+      "usage_count": 3,
       "examples": [
         "2610.27364",
-        "2610.39302"
+        "2610.39302",
+        "2612.37438"
+      ]
+    },
+    {
+      "name": "preference-based reinforcement learning",
+      "description": "Reinforcement learning methods that integrate human preference feedback into the policy learning process during training, including preference model learning, interactive preference querying, and evolutionary or optimization-based policy search aligned with user preferences.",
+      "created_at": "2026-12-25T07:30:52Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.32469"
       ]
     },
     {
@@ -12118,7 +12181,7 @@
       "name": "robot action chunking",
       "description": "Methods for robot control policies that predict and execute temporally extended chunks of actions, often to improve smoothness, consistency, and real-time performance in manipulation tasks.",
       "created_at": "2026-05-28T05:57:43Z",
-      "usage_count": 12,
+      "usage_count": 13,
       "examples": [
         "2605.24931",
         "2602.08602",
@@ -12131,7 +12194,8 @@
         "2610.05719",
         "2611.13482",
         "2612.04360",
-        "2612.17541"
+        "2612.17541",
+        "2612.37079"
       ]
     },
     {
@@ -12410,11 +12474,12 @@
       "name": "scientific knowledge graphs",
       "description": "Construction and use of structured knowledge graphs from scientific literature to represent entities, relations, provenance, and evolution patterns for discovery, retrieval, and research automation.",
       "created_at": "2026-05-28T07:42:54Z",
-      "usage_count": 3,
+      "usage_count": 4,
       "examples": [
         "2604.28158",
         "2605.22878",
-        "2606.25363"
+        "2606.25363",
+        "2612.39004"
       ]
     },
     {
@@ -12588,6 +12653,15 @@
       ]
     },
     {
+      "name": "sequential recommendation",
+      "description": "Modeling ordered user or organization interaction and purchase sequences to predict next items, including dataset construction, evaluation protocols, and sequence-based recommender architectures.",
+      "created_at": "2026-12-25T07:36:10Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.36801"
+      ]
+    },
+    {
       "name": "sim-to-real robot learning",
       "description": "Methods for training robot policies in simulation that transfer robustly to real-world hardware, often using domain randomization, dynamics uncertainty modeling, or zero-shot transfer techniques.",
       "created_at": "2026-05-28T09:11:59Z",
@@ -12630,6 +12704,15 @@
       "usage_count": 1,
       "examples": [
         "2612.21959"
+      ]
+    },
+    {
+      "name": "simultaneous machine translation",
+      "description": "Simultaneous/streaming machine translation, where models make incremental READ/WRITE decisions at each step to balance translation quality against latency, including LLM adaptation and policy optimization for quality-latency trade-offs.",
+      "created_at": "2026-12-25T07:25:07Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.36232"
       ]
     },
     {
@@ -12931,6 +13014,15 @@
       "examples": [
         "2604.17435",
         "2603.16924"
+      ]
+    },
+    {
+      "name": "sports action forecasting",
+      "description": "Forecasting the actions and intentions of players in team sports (e.g., soccer) from tracking or broadcast data, including modeling of player identity and skill descriptors within multi-agent game states.",
+      "created_at": "2026-12-25T07:34:41Z",
+      "usage_count": 1,
+      "examples": [
+        "2612.37769"
       ]
     },
     {
@@ -13720,7 +13812,7 @@
       "name": "Transformer interpretability",
       "description": "Research on understanding, diagnosing, and mitigating internal Transformer behaviors such as attention patterns, mechanistic phenomena, and their effects on training, inference, hallucination, and model reliability.",
       "created_at": "2026-05-28T06:58:33Z",
-      "usage_count": 17,
+      "usage_count": 18,
       "examples": [
         "2604.10098",
         "2604.04385",
@@ -13738,7 +13830,8 @@
         "2607.19139",
         "2609.07139",
         "2609.23551",
-        "2612.09835"
+        "2612.09835",
+        "2612.39322"
       ]
     },
     {
@@ -14750,7 +14843,7 @@
       "name": "vision-language-action models",
       "description": "Research on adapting vision-language representations into action-conditioned robotic policy models, including embodied supervision, robot trajectory pretraining, and parameter-efficient adaptation strategies for VLA initialization and control.",
       "created_at": "2026-05-28T05:55:45Z",
-      "usage_count": 166,
+      "usage_count": 167,
       "examples": [
         "2605.25802",
         "2603.25406",
@@ -14917,7 +15010,8 @@
         "2612.21677",
         "2612.28879",
         "2612.35146",
-        "2612.31345"
+        "2612.31345",
+        "2612.38446"
       ]
     },
     {
@@ -15177,9 +15271,10 @@
       "name": "visual-tactile learning",
       "description": "Learning representations and policies from synchronized visual and tactile data, typically using large-scale human interaction datasets to improve downstream perception and robot manipulation.",
       "created_at": "2026-10-13T07:25:58Z",
-      "usage_count": 1,
+      "usage_count": 2,
       "examples": [
-        "2610.10288"
+        "2610.10288",
+        "2612.37032"
       ]
     },
     {
@@ -15346,7 +15441,7 @@
       "name": "world models",
       "description": "Models that learn to generate or predict interactive environment dynamics from observations and actions, often for simulation, planning, or embodied agent control.",
       "created_at": "2026-05-28T05:37:10Z",
-      "usage_count": 364,
+      "usage_count": 367,
       "examples": [
         "2605.28816",
         "2603.25240",
@@ -15709,7 +15804,10 @@
         "2612.37754",
         "2612.37697",
         "2612.35528",
-        "2612.29375"
+        "2612.29375",
+        "2612.38306",
+        "2612.38982",
+        "2612.39633"
       ]
     },
     {
